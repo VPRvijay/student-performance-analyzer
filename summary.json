@@ -1,0 +1,300 @@
+{
+  "audit": {
+    "rows": 510,
+    "duplicate_rows": 10,
+    "missing": {
+      "Student_ID": 0,
+      "Name": 0,
+      "Gender": 8,
+      "Department": 0,
+      "Section": 0,
+      "Attendance_Pct": 20,
+      "Study_Hours_Per_Week": 15,
+      "Internet_Access": 0,
+      "Parental_Education": 18,
+      "Extracurricular": 0,
+      "Math": 15,
+      "Python": 12,
+      "Statistics": 0,
+      "DBMS": 0,
+      "English": 10,
+      "Exam_Date": 0
+    },
+    "rows_after_deduplication": 500,
+    "missing_after_cleaning": {
+      "Student_ID": 0,
+      "Name": 0,
+      "Gender": 0,
+      "Department": 0,
+      "Section": 0,
+      "Attendance_Pct": 0,
+      "Study_Hours_Per_Week": 0,
+      "Internet_Access": 0,
+      "Parental_Education": 0,
+      "Extracurricular": 0,
+      "Math": 0,
+      "Python": 0,
+      "Statistics": 0,
+      "DBMS": 0,
+      "English": 0,
+      "Exam_Date": 0,
+      "Total": 0,
+      "Average": 0,
+      "Grade": 0,
+      "Result": 0
+    }
+  },
+  "rows_cleaned": 500,
+  "columns_cleaned": 20,
+  "outlier_policy": "Study hours clipped at zero then IQR bounds; Statistics clipped to IQR bounds; rows retained.",
+  "grade_distribution": {
+    "C": 174,
+    "B": 166,
+    "A": 83,
+    "D": 69,
+    "F": 8
+  },
+  "result_distribution": {
+    "Pass": 492,
+    "Fail": 8
+  },
+  "department_average": {
+    "CS": 59.47,
+    "Commerce": 59.19,
+    "ECE": 61.65,
+    "IT": 59.37,
+    "Mechanical": 61.78
+  },
+  "department_count": {
+    "CS": 159,
+    "Commerce": 49,
+    "ECE": 94,
+    "IT": 119,
+    "Mechanical": 79
+  },
+  "subject_average": {
+    "Math": 57.36,
+    "Python": 62.78,
+    "Statistics": 55.54,
+    "DBMS": 61.05,
+    "English": 64.24
+  },
+  "correlation": {
+    "Study_Hours_Per_Week": {
+      "Study_Hours_Per_Week": 1.0,
+      "Attendance_Pct": 0.057,
+      "Average": 0.775
+    },
+    "Attendance_Pct": {
+      "Study_Hours_Per_Week": 0.057,
+      "Attendance_Pct": 1.0,
+      "Average": 0.425
+    },
+    "Average": {
+      "Study_Hours_Per_Week": 0.775,
+      "Attendance_Pct": 0.425,
+      "Average": 1.0
+    }
+  },
+  "covariance": {
+    "Study_Hours_Per_Week": {
+      "Study_Hours_Per_Week": 26.622,
+      "Attendance_Pct": 3.082,
+      "Average": 38.911
+    },
+    "Attendance_Pct": {
+      "Study_Hours_Per_Week": 3.082,
+      "Attendance_Pct": 110.175,
+      "Average": 43.398
+    },
+    "Average": {
+      "Study_Hours_Per_Week": 38.911,
+      "Attendance_Pct": 43.398,
+      "Average": 94.791
+    }
+  },
+  "descriptive_statistics": {
+    "Average": {
+      "mean": 60.19,
+      "median": 59.8,
+      "mode": 59.8,
+      "variance": 94.79,
+      "std": 9.74,
+      "percentiles": {
+        "25": 53.55,
+        "50": 59.8,
+        "75": 67.4,
+        "90": 73.0
+      }
+    },
+    "Math": {
+      "mean": 57.36,
+      "median": 57.0,
+      "mode": 57.0,
+      "variance": 163.92,
+      "std": 12.8,
+      "percentiles": {
+        "25": 49.0,
+        "50": 57.0,
+        "75": 65.25,
+        "90": 74.0
+      }
+    },
+    "Python": {
+      "mean": 62.78,
+      "median": 63.0,
+      "mode": 63.0,
+      "variance": 154.54,
+      "std": 12.43,
+      "percentiles": {
+        "25": 54.0,
+        "50": 63.0,
+        "75": 71.0,
+        "90": 79.0
+      }
+    },
+    "Statistics": {
+      "mean": 55.54,
+      "median": 55.0,
+      "mode": 52.0,
+      "variance": 193.94,
+      "std": 13.93,
+      "percentiles": {
+        "25": 47.0,
+        "50": 55.0,
+        "75": 65.0,
+        "90": 73.1
+      }
+    },
+    "DBMS": {
+      "mean": 61.05,
+      "median": 61.0,
+      "mode": 62.0,
+      "variance": 158.51,
+      "std": 12.59,
+      "percentiles": {
+        "25": 52.0,
+        "50": 61.0,
+        "75": 69.0,
+        "90": 77.0
+      }
+    },
+    "English": {
+      "mean": 64.24,
+      "median": 64.0,
+      "mode": 64.0,
+      "variance": 148.09,
+      "std": 12.17,
+      "percentiles": {
+        "25": 56.0,
+        "50": 64.0,
+        "75": 73.0,
+        "90": 79.0
+      }
+    },
+    "Attendance_Pct": {
+      "mean": 79.39,
+      "median": 80.1,
+      "mode": 80.1,
+      "variance": 110.17,
+      "std": 10.5,
+      "percentiles": {
+        "25": 72.65,
+        "50": 80.1,
+        "75": 86.22,
+        "90": 92.81
+      }
+    },
+    "Study_Hours_Per_Week": {
+      "mean": 13.15,
+      "median": 13.2,
+      "mode": 13.2,
+      "variance": 26.62,
+      "std": 5.16,
+      "percentiles": {
+        "25": 9.67,
+        "50": 13.2,
+        "75": 16.5,
+        "90": 19.6
+      }
+    }
+  },
+  "internet_average": {
+    "No": 57.23,
+    "Yes": 60.83
+  },
+  "at_risk_count": 49,
+  "at_risk_percent": 9.8,
+  "top_10": [
+    {
+      "Student_ID": "S1368",
+      "Name": "Praveen Krishnan",
+      "Department": "Mechanical",
+      "Average": 86.8,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1490",
+      "Name": "Meena Krishnan",
+      "Department": "CS",
+      "Average": 85.8,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1157",
+      "Name": "Manoj Murugan",
+      "Department": "IT",
+      "Average": 82.4,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1297",
+      "Name": "Sowmya Krishnan",
+      "Department": "CS",
+      "Average": 81.2,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1049",
+      "Name": "Lakshmi Devi",
+      "Department": "ECE",
+      "Average": 81.0,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1204",
+      "Name": "Swetha Selvam",
+      "Department": "CS",
+      "Average": 80.0,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1298",
+      "Name": "Suresh Kumar",
+      "Department": "Mechanical",
+      "Average": 79.6,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1310",
+      "Name": "Manoj Babu",
+      "Department": "ECE",
+      "Average": 79.6,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1238",
+      "Name": "Karthik Selvam",
+      "Department": "CS",
+      "Average": 78.8,
+      "Grade": "A"
+    },
+    {
+      "Student_ID": "S1075",
+      "Name": "Deepa Sundaram",
+      "Department": "Mechanical",
+      "Average": 78.8,
+      "Grade": "A"
+    }
+  ]
+}
